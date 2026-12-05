@@ -6,3 +6,7 @@ coverage/
 .env.*
 # Your profile (GitHub handle, email) lives in %LOCALAPPDATA%\Teaching\,
 # not here - nothing personal should ever be committed from this repo.
+
+# Build leftovers (fleet standard gitignore)
+*.tsbuildinfo
+vite.config.*.timestamp-*
